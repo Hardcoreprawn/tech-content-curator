@@ -34245,5 +34245,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 57,
+    "duplicates_found": 2,
+    "patterns_used": 5635,
+    "timestamp": "2026-11-29T06:10:19.011205",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "PocketBase has moved off GitHub",
+        "removed_items": [
+          "Show HN: Archive95, an independent archive of the early web\n\nHi, my name is Ian and I&#x27;m the cre"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
