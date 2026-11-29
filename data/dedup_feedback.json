@@ -34268,5 +34268,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 66,
+    "duplicates_found": 1,
+    "patterns_used": 5637,
+    "timestamp": "2026-11-29T18:12:04.428686",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Anyone else still trying to work out how we went from \u201cgo paperless to save trees\u201d and \u201creduce your ",
+        "removed_items": [
+          "Get a Cable Modem Go to Jail (1999)"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
