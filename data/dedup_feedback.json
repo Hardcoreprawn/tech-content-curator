@@ -34284,5 +34284,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 5,
+    "patterns_used": 5647,
+    "timestamp": "2026-11-30T02:03:44.839060",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "It's 2028. You just recorded your kid's band concert. It was cute. You want to send an MP4 file to g",
+        "removed_items": [
+          "Marmot, an Alternative Go Compiler"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude and I found a dwarf planet candidate\n\n<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Banned from Google?",
+        "removed_items": [
+          "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
