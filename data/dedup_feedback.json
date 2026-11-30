@@ -34344,5 +34344,36 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 4,
+    "patterns_used": 5659,
+    "timestamp": "2026-11-30T18:13:31.836302",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "to every web developer who does this: go fuck yourself",
+        "removed_items": [
+          "Artex, go hack yourself: How we got RCE in ARTEX"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "removed_items": [
+          "The state of Rust allocators in 2026: stabilised"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "People report Claude sabotages any ML-related projects/tasks",
+        "removed_items": [
+          "Claude and I found a dwarf planet candidate\n\n<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
