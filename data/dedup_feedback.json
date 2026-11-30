@@ -34314,5 +34314,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 39,
+    "duplicates_found": 3,
+    "patterns_used": 5653,
+    "timestamp": "2026-11-30T06:15:10.853491",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "What in the headless horseman is going on with google street view at the brooklyn navy yard? Is this",
+        "removed_items": [
+          "Banned from Google?"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "It's 2028. You just recorded your kid's band concert. It was cute. You want to send an MP4 file to g",
+        "removed_items": [
+          "*One single pageload on the site* Hey do you want to use our AI? Use our site with agents. Use OUR a"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+        "removed_items": [
+          "Four federal cases trace $974M in Nvidia chips and servers to China"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
