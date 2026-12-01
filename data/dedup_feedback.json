@@ -34375,5 +34375,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 2,
+    "patterns_used": 5663,
+    "timestamp": "2026-12-01T18:17:04.612545",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Claude's 5-minute timer is 23% of your coding bill",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Ty 1.0: an extremely fast Python type checker and language server",
+        "removed_items": [
+          "awesome-python\n\nThe definitive list that answers \"I want to do X in Python, which tool should I use?"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
