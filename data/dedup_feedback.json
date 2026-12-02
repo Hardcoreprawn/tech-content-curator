@@ -34428,5 +34428,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 56,
+    "duplicates_found": 3,
+    "patterns_used": 5675,
+    "timestamp": "2026-12-02T06:13:59.843595",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Amazon Ergo: A fast, cost-effective open-weights model\n\n<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x",
+        "removed_items": [
+          "Amazon S3 now supports reading parts of multipart uploads in progress"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Ty 1.0: Fast Python type checker and language server",
+        "removed_items": [
+          "awesome-python\n\nThe definitive list that answers \"I want to do X in Python, which tool should I use?"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
