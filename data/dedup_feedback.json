@@ -34474,5 +34474,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 2,
+    "patterns_used": 5681,
+    "timestamp": "2026-12-03T02:06:44.678834",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Fedi is one of the few places I hang out where I see people pushing themselves and their art and cod",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Laravel Go",
+        "removed_items": [
+          "Getting to Go: The Journey of Go's Garbage Collector (2018)"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
