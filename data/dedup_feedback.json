@@ -34514,5 +34514,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 63,
+    "duplicates_found": 3,
+    "patterns_used": 5684,
+    "timestamp": "2026-12-04T02:03:49.845112",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Not sure how to reconcile the claims that Jensen Huang is the irreplaceable load-bearing nail on whi",
+        "removed_items": [
+          "A \u201ckeep your eye on the ball\u201d reminder: the big concern isn\u2019t whether Jensen Huang leaked secrets in",
+          "Jensen Huang\u2019s defiant approach during appearance before Senate committee\n\n<a href=\"https:&#x2F;&#x2"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Personal Finance in Claude",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
