@@ -34538,5 +34538,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 1,
+    "patterns_used": 5686,
+    "timestamp": "2026-12-04T06:10:46.812839",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Personal Finance in Claude",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
