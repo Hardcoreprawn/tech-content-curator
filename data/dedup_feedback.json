@@ -34554,5 +34554,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 63,
+    "duplicates_found": 2,
+    "patterns_used": 5690,
+    "timestamp": "2026-12-04T18:12:41.413204",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "removed_items": [
+          "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]

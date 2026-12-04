@@ -1368102,5 +1368102,1269 @@
       "open_issues": 1698
     },
     "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.733275+00:00",
+    "content_preview": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "content_length": 79,
+    "heuristic_score": 0.35000000000000003,
+    "ai_score": 0.0,
+    "score_gap": -0.35000000000000003,
+    "heuristic_reasoning": "Heuristic: short but viable, 2 tech keyword(s), no code examples, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 419,
+      "comments": 209,
+      "time": 1796391338,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.650497+00:00",
+    "content_preview": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+    "content_length": 57,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 5,
+      "comments": 0,
+      "time": 1796407399,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.537393+00:00",
+    "content_preview": "This report from the Minnesota Truth Council on the ICE invasion is really important \u2014 and it\u2019s one of those things that\u2019s almost too large to take in, too much for the press to figure out how to get ",
+    "content_length": 452,
+    "heuristic_score": 1.0499999999999998,
+    "ai_score": 0.0,
+    "score_gap": -1.0499999999999998,
+    "heuristic_reasoning": "Heuristic: substantial length, 1 tech keyword(s), includes links, high engagement (233), announcement content, somewhat educational, single source, thread post (may lack context), contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 44,
+      "reblogs_count": 90,
+      "replies_count": 3,
+      "created_at": "2026-12-04T16:01:34.160Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.173977+00:00",
+    "content_preview": "Hey, you! Do you have experience with human-writing C code? Tried out # NetBSD and curious about doing more? Got some downtime between jobs, or want to get some experience over your winter holiday? We",
+    "content_length": 620,
+    "heuristic_score": 1.25,
+    "ai_score": 0.0,
+    "score_gap": -1.25,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), includes links, very high engagement (668), no code examples, contains undervalued keyword: what, contains undervalued keyword: your, contains undervalued keyword: code, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.55 adaptive)",
+    "metadata": {
+      "favourites_count": 144,
+      "reblogs_count": 247,
+      "replies_count": 10,
+      "created_at": "2026-12-04T14:52:29.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.237801+00:00",
+    "content_preview": "At university, a supervisor once set me the following C question: \"You have a fully ANSI-compliant C compiler, except that it has a bug which prevents it from recognising 'struct' as a keyword. Reimpl",
+    "content_length": 1366,
+    "heuristic_score": 0.5800000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.5800000000000001,
+    "heuristic_reasoning": "Heuristic: very long, 2 tech keyword(s), high engagement (269), no code examples, no sources cited, contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 129,
+      "reblogs_count": 55,
+      "replies_count": 10,
+      "created_at": "2026-12-04T15:04:02.311Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.516269+00:00",
+    "content_preview": "WLFI just dropped below 1\u00a2 for the first time, continuing to sink even after World Liberty Financial stopped borrowing against it. AI Financial still has $31.5 million in loans backed by its WLFI, and",
+    "content_length": 992,
+    "heuristic_score": 0.5800000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.5800000000000001,
+    "heuristic_reasoning": "Heuristic: very long, 1 tech keyword(s), high engagement (169), no sources cited, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 50,
+      "reblogs_count": 52,
+      "replies_count": 5,
+      "created_at": "2026-12-04T16:23:43.329Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.094221+00:00",
+    "content_preview": "WE'RE BAAAACK!!!! Thank you everyone for your patience; the delay in turning the site back on has been very frustrating for us. We'll have details in our next Newsletter. https://www. gutenberg.org/",
+    "content_length": 198,
+    "heuristic_score": 0.69,
+    "ai_score": 0.0,
+    "score_gap": -0.69,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), includes links, high engagement (151), no code examples, link-only, shallow, single source, excessive punctuation, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 26,
+      "reblogs_count": 52,
+      "replies_count": 7,
+      "created_at": "2026-12-04T17:41:12.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.212801+00:00",
+    "content_preview": "Nvidia are going to fail to file its quarterly update with the SEC and investors today, a requirement. Nobody knows why. https://www. semafor.com/article/12/04/2026 /nvidia-likely-to-delay-quarterly-f",
+    "content_length": 248,
+    "heuristic_score": 0.6699999999999999,
+    "ai_score": 0.0,
+    "score_gap": -0.6699999999999999,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), includes links, high engagement (186), personal content, newsworthy announcement, no code examples, link-only, shallow, single source, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 38,
+      "reblogs_count": 62,
+      "replies_count": 8,
+      "created_at": "2026-12-04T17:17:28.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.319931+00:00",
+    "content_preview": "Europe, when you're done with your large owl, can you send her our way? We have a few data center projects we need her to stop too",
+    "content_length": 130,
+    "heuristic_score": 0.85,
+    "ai_score": 0.0,
+    "score_gap": -0.85,
+    "heuristic_reasoning": "Heuristic: good length, very high engagement (660), contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 256,
+      "reblogs_count": 181,
+      "replies_count": 14,
+      "created_at": "2026-12-04T13:59:03.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.261339+00:00",
+    "content_preview": "can i find some # NoAI folks who know C++/Qt (or want to learn) and would be interested in helping maintain a password manager that makes the same commitment? we have loooots of good first issues and ",
+    "content_length": 256,
+    "heuristic_score": 1.03,
+    "ai_score": 0.0,
+    "score_gap": -1.03,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), very high engagement (962), active discussion, somewhat educational, no code examples, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 198,
+      "reblogs_count": 340,
+      "replies_count": 28,
+      "created_at": "2026-12-04T11:32:47.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.179903+00:00",
+    "content_preview": "\ud83d\udea8 BREAKING \ud83d\udea8 $company spokesperson confirmed that $company was the innocent victim of a sophisticated attack. They went on to explain that $company takes security very seriously. The advanced persiste",
+    "content_length": 348,
+    "heuristic_score": 1.0,
+    "ai_score": 0.0,
+    "score_gap": -1.0,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), high engagement (448), newsworthy announcement, no code examples, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 185,
+      "reblogs_count": 115,
+      "replies_count": 11,
+      "created_at": "2026-12-04T14:37:05.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.256309+00:00",
+    "content_preview": "I did another post where I suggested that banning cars is the only way to make our cities safer. My notifications are full of people suggesting this isn't viable without spending billions on better pu",
+    "content_length": 632,
+    "heuristic_score": 0.5499999999999999,
+    "ai_score": 0.0,
+    "score_gap": -0.5499999999999999,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), very high engagement (555), no code examples, no sources cited, not actionable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 182,
+      "reblogs_count": 161,
+      "replies_count": 17,
+      "created_at": "2026-12-04T12:53:51.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.306982+00:00",
+    "content_preview": "Your terminal 2026, wrapped: - you added 37 new aliases - you have used 2 new aliases more than once - you ran 28 destructive commands on the wrong SSH host - there are 7 [y/N] confirmations still wai",
+    "content_length": 383,
+    "heuristic_score": 1.2000000000000002,
+    "ai_score": 0.0,
+    "score_gap": -1.2000000000000002,
+    "heuristic_reasoning": "Heuristic: good length, 3 tech keywords, includes code, good engagement (81), contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 12,
+      "reblogs_count": 27,
+      "replies_count": 5,
+      "created_at": "2026-12-04T17:27:18.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.199945+00:00",
+    "content_preview": "# foxesInLove # comic Source: https:// bsky.app/profile/foxes-in-love .bsky.social/post/3n3txsvt7ic2h Copyright: https:// foxesinlove.net",
+    "content_length": 137,
+    "heuristic_score": 0.65,
+    "ai_score": 0.0,
+    "score_gap": -0.65,
+    "heuristic_reasoning": "Heuristic: good length, includes links, high engagement (369), link-only, shallow, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 182,
+      "reblogs_count": 86,
+      "replies_count": 5,
+      "created_at": "2026-12-04T14:37:04.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.521155+00:00",
+    "content_preview": "\"The NSA works and has always worked for fascists and should not be trusted for security advice\" should not be a controversial position.",
+    "content_length": 136,
+    "heuristic_score": 1.0,
+    "ai_score": 0.0,
+    "score_gap": -1.0,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), high engagement (119), announcement content, no code examples, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 49,
+      "reblogs_count": 32,
+      "replies_count": 2,
+      "created_at": "2026-12-04T13:43:55.126Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:47.195963+00:00",
+    "content_preview": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "content_length": 66,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 301,
+      "comments": 200,
+      "time": 1796400011,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.889251+00:00",
+    "content_preview": "Icewind Dale",
+    "content_length": 12,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 43,
+      "comments": 18,
+      "time": 1796404105,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.001787+00:00",
+    "content_preview": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "content_length": 50,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 58,
+      "comments": 15,
+      "time": 1796402849,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.679616+00:00",
+    "content_preview": "Wax: A User-Friendly Syntax for WebAssembly",
+    "content_length": 43,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 93,
+      "comments": 21,
+      "time": 1796397141,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.826004+00:00",
+    "content_preview": "Got PQC?",
+    "content_length": 8,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 230,
+      "comments": 105,
+      "time": 1796385020,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.109750+00:00",
+    "content_preview": "Into which trinitarian heresy hath ye fallen?",
+    "content_length": 45,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 11,
+      "comments": 5,
+      "time": 1796406534,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.096451+00:00",
+    "content_preview": "HN Jobs Trends",
+    "content_length": 14,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 151,
+      "comments": 89,
+      "time": 1796399877,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.994429+00:00",
+    "content_preview": "AI Victory Conditions",
+    "content_length": 21,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 15,
+      "comments": 3,
+      "time": 1796402552,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.182559+00:00",
+    "content_preview": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX\n\nHi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and ",
+    "content_length": 1598,
+    "heuristic_score": 1.33,
+    "ai_score": 0.0,
+    "score_gap": -1.33,
+    "heuristic_reasoning": "Heuristic: very long, 4 tech keywords, includes links, includes code, structured text, some depth, contains undervalued keyword: show, contains undervalued keyword: your, contains undervalued keyword: code, engagement above learned threshold: 0 (+0.45 adaptive)",
+    "metadata": {
+      "score": 58,
+      "comments": 19,
+      "time": 1796400199,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.793370+00:00",
+    "content_preview": "How I almost found the eMudhra d=4 Private Key",
+    "content_length": 46,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 303,
+      "comments": 55,
+      "time": 1796375731,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.956697+00:00",
+    "content_preview": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "content_length": 78,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 68,
+      "comments": 12,
+      "time": 1796310675,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:53.862343+00:00",
+    "content_preview": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "content_length": 78,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), announcement content, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 417,
+      "comments": 139,
+      "time": 1796387872,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.397173+00:00",
+    "content_preview": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+    "content_length": 79,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 379,
+      "comments": 257,
+      "time": 1796395043,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.541221+00:00",
+    "content_preview": "The spectrum between coding and vibe coding",
+    "content_length": 43,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 26,
+      "comments": 13,
+      "time": 1796402033,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.319843+00:00",
+    "content_preview": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+    "content_length": 75,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 3,
+      "comments": 0,
+      "time": 1796406972,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.215614+00:00",
+    "content_preview": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "content_length": 62,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 166,
+      "comments": 105,
+      "time": 1796392324,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:12:54.569475+00:00",
+    "content_preview": "Where Does the Fourier Transform Come From?",
+    "content_length": 43,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 17,
+      "comments": 4,
+      "time": 1796400202,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.366273+00:00",
+    "content_preview": "Avoiding embarrassment is getting expensive",
+    "content_length": 43,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 344,
+      "comments": 213,
+      "time": 1796369358,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.549013+00:00",
+    "content_preview": "How far behind are open-weight models?",
+    "content_length": 38,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 774,
+      "comments": 603,
+      "time": 1796314977,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.524954+00:00",
+    "content_preview": "Rex is now available to everyone",
+    "content_length": 32,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 1024,
+      "comments": 356,
+      "time": 1796318453,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.557492+00:00",
+    "content_preview": "Cloudflare will be fully post-quantum in 2027",
+    "content_length": 45,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 903,
+      "comments": 446,
+      "time": 1796300798,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.605295+00:00",
+    "content_preview": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "content_length": 51,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 383,
+      "comments": 96,
+      "time": 1796329854,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.687373+00:00",
+    "content_preview": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "content_length": 59,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 140,
+      "comments": 8,
+      "time": 1796357826,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.906802+00:00",
+    "content_preview": "Plain Text Accounting",
+    "content_length": 21,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 149,
+      "comments": 56,
+      "time": 1796358563,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.992956+00:00",
+    "content_preview": "Intellectual Debt After Generative AI",
+    "content_length": 37,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 341,
+      "comments": 277,
+      "time": 1796369084,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.894526+00:00",
+    "content_preview": "build-your-own-x\n\nMaster programming by recreating your favorite technologies from scratch.",
+    "content_length": 91,
+    "heuristic_score": 0.6,
+    "ai_score": 0.0,
+    "score_gap": -0.6,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), structured text, curated list repository, contains undervalued keyword: from, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "language": "Markdown",
+      "source_name": "github_trending",
+      "stars": 567418,
+      "forks": 53010,
+      "watchers": 567418,
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ],
+      "open_issues": 653
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.988495+00:00",
+    "content_preview": "awesome\n\n\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+    "content_length": 166,
+    "heuristic_score": 0.4,
+    "ai_score": 0.0,
+    "score_gap": -0.4,
+    "heuristic_reasoning": "Heuristic: good length, structured text, curated list repository, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Unknown",
+      "source_name": "github_trending",
+      "stars": 547514,
+      "forks": 38866,
+      "watchers": 547514,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ],
+      "open_issues": 102
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.652090+00:00",
+    "content_preview": "public-apis\n\nA collective list of free APIs",
+    "content_length": 43,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), structured text, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 502956,
+      "forks": 56820,
+      "watchers": 502956,
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list",
+        "lists",
+        "open-source",
+        "public",
+        "public-api",
+        "public-apis",
+        "resources",
+        "software"
+      ],
+      "open_issues": 3220
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:00.806290+00:00",
+    "content_preview": "rea\n\nReverse engineer anything with agents, from app behavior down to native binaries.",
+    "content_length": 86,
+    "heuristic_score": 0.45,
+    "ai_score": 0.0,
+    "score_gap": -0.45,
+    "heuristic_reasoning": "Heuristic: short but viable, structured text, contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "language": "TypeScript",
+      "source_name": "github_trending",
+      "stars": 489375,
+      "forks": 118261,
+      "watchers": 489375,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "open_issues": 1196
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:01.031016+00:00",
+    "content_preview": "freeCodeCamp\n\nfreeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "content_length": 125,
+    "heuristic_score": 1.0299999999999998,
+    "ai_score": 0.0,
+    "score_gap": -1.0299999999999998,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), structured text, somewhat educational, contains undervalued keyword: computer, contains undervalued keyword: code, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "language": "TypeScript",
+      "source_name": "github_trending",
+      "stars": 459920,
+      "forks": 47370,
+      "watchers": 459920,
+      "topics": [
+        "careers",
+        "certification",
+        "community",
+        "curriculum",
+        "d3",
+        "education",
+        "freecodecamp",
+        "javascript",
+        "learn-to-code",
+        "math",
+        "nodejs",
+        "nonprofits",
+        "programming",
+        "react",
+        "teachers"
+      ],
+      "open_issues": 140
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:01.306946+00:00",
+    "content_preview": "free-programming-books\n\n:books: Freely available programming books",
+    "content_length": 66,
+    "heuristic_score": 0.4,
+    "ai_score": 0.0,
+    "score_gap": -0.4,
+    "heuristic_reasoning": "Heuristic: short but viable, 2 tech keyword(s), structured text, organization account, no code examples, curated list repository, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 403205,
+      "forks": 67394,
+      "watchers": 403205,
+      "topics": [
+        "books",
+        "education",
+        "hacktoberfest",
+        "list",
+        "resource"
+      ],
+      "open_issues": 143
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:01.376412+00:00",
+    "content_preview": "openclaw\n\nThe AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+    "content_length": 83,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), structured text, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "TypeScript",
+      "source_name": "github_trending",
+      "stars": 395638,
+      "forks": 83080,
+      "watchers": 395638,
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "open_issues": 9884
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:01.541127+00:00",
+    "content_preview": "system-design-primer\n\nLearn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+    "content_length": 127,
+    "heuristic_score": 0.78,
+    "ai_score": 0.0,
+    "score_gap": -0.78,
+    "heuristic_reasoning": "Heuristic: good length, structured text, educational content, some depth, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 379319,
+      "forks": 59465,
+      "watchers": 379319,
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview",
+        "interview-practice",
+        "interview-questions",
+        "programming",
+        "python",
+        "system",
+        "web",
+        "web-application",
+        "webapp"
+      ],
+      "open_issues": 650
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.014297+00:00",
+    "content_preview": "developer-roadmap\n\nInteractive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "content_length": 119,
+    "heuristic_score": 0.63,
+    "ai_score": 0.0,
+    "score_gap": -0.63,
+    "heuristic_reasoning": "Heuristic: good length, structured text, somewhat educational, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "TypeScript",
+      "source_name": "github_trending",
+      "stars": 373319,
+      "forks": 45633,
+      "watchers": 373319,
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap",
+        "developer-roadmap",
+        "devops-roadmap",
+        "frontend-roadmap",
+        "go-roadmap",
+        "java-roadmap",
+        "javascript-roadmap",
+        "nodejs-roadmap",
+        "python-roadmap",
+        "qa-roadmap",
+        "react-roadmap",
+        "roadmap",
+        "software-architect-roadmap",
+        "vue-roadmap"
+      ],
+      "open_issues": 3
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:06.933693+00:00",
+    "content_preview": "coding-interview-university\n\nA complete computer science study plan to become a software engineer.",
+    "content_length": 98,
+    "heuristic_score": 0.65,
+    "ai_score": 0.0,
+    "score_gap": -0.65,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), structured text, contains undervalued keyword: computer, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "language": "Unknown",
+      "source_name": "github_trending",
+      "stars": 365400,
+      "forks": 85310,
+      "watchers": 365400,
+      "topics": [
+        "algorithm",
+        "algorithms",
+        "coding-interview",
+        "coding-interviews",
+        "computer-science",
+        "data-structures",
+        "interview",
+        "interview-prep",
+        "interview-preparation",
+        "programming-interviews",
+        "software-engineering",
+        "study-plan"
+      ],
+      "open_issues": 29
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.342948+00:00",
+    "content_preview": "awesome-selfhosted\n\nA list of Free Software network services and web applications which can be hosted on your own servers",
+    "content_length": 121,
+    "heuristic_score": 0.6,
+    "ai_score": 0.0,
+    "score_gap": -0.6,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), structured text, no code examples, curated list repository, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "language": "Unknown",
+      "source_name": "github_trending",
+      "stars": 343127,
+      "forks": 16045,
+      "watchers": 343127,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "open_issues": 0
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.422448+00:00",
+    "content_preview": "skills\n\nSkills for Real Engineers. Straight from my .agents directory.",
+    "content_length": 70,
+    "heuristic_score": 0.65,
+    "ai_score": 0.0,
+    "score_gap": -0.65,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), structured text, contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "language": "Shell",
+      "source_name": "github_trending",
+      "stars": 339320,
+      "forks": 28644,
+      "watchers": 339320,
+      "topics": [],
+      "open_issues": 251
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.258424+00:00",
+    "content_preview": "awesome-python\n\nThe definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "content_length": 101,
+    "heuristic_score": 0.6,
+    "ai_score": 0.0,
+    "score_gap": -0.6,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), structured text, curated list repository, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 337972,
+      "forks": 29191,
+      "watchers": 337972,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "open_issues": 24
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.175324+00:00",
+    "content_preview": "superpowers\n\nAn agentic skills framework & software development methodology that works.",
+    "content_length": 87,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 2 tech keyword(s), structured text, no code examples, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Shell",
+      "source_name": "github_trending",
+      "stars": 332724,
+      "forks": 29819,
+      "watchers": 332724,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "open_issues": 389
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.557920+00:00",
+    "content_preview": "project-based-learning\n\nCurated list of project-based tutorials",
+    "content_length": 63,
+    "heuristic_score": 0.5,
+    "ai_score": 0.0,
+    "score_gap": -0.5,
+    "heuristic_reasoning": "Heuristic: short but viable, structured text, educational content, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 291019,
+      "forks": 36907,
+      "watchers": 291019,
+      "topics": [
+        "beginner-project",
+        "cpp",
+        "golang",
+        "javascript",
+        "project",
+        "python",
+        "tutorial",
+        "webdevelopment"
+      ],
+      "open_issues": 218
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.395608+00:00",
+    "content_preview": "deepseek-harness\n\nDeepSeek Harness: Everything is a Plugin.",
+    "content_length": 59,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: short but viable, structured text, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "TypeScript",
+      "source_name": "github_trending",
+      "stars": 290932,
+      "forks": 36493,
+      "watchers": 290932,
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "open_issues": 0
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.855201+00:00",
+    "content_preview": "hermes-agent\n\nThe agent that grows with you",
+    "content_length": 43,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, structured text, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "Python",
+      "source_name": "github_trending",
+      "stars": 268295,
+      "forks": 61135,
+      "watchers": 268295,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "open_issues": 54510
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.840445+00:00",
+    "content_preview": "linux\n\nLinux kernel source tree",
+    "content_length": 31,
+    "heuristic_score": 0.6000000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.6000000000000001,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), structured text, authority account, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "C",
+      "source_name": "github_trending",
+      "stars": 257443,
+      "forks": 67007,
+      "watchers": 257443,
+      "topics": [],
+      "open_issues": 3
+    },
+    "source": "github"
+  },
+  {
+    "timestamp": "2026-12-04T18:13:07.986962+00:00",
+    "content_preview": "react\n\nThe library for web and native user interfaces.",
+    "content_length": 54,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), structured text, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "language": "JavaScript",
+      "source_name": "github_trending",
+      "stars": 252729,
+      "forks": 51989,
+      "watchers": 252729,
+      "topics": [
+        "declarative",
+        "frontend",
+        "javascript",
+        "library",
+        "react",
+        "ui"
+      ],
+      "open_issues": 1703
+    },
+    "source": "github"
   }
 ]
