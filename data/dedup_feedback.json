@@ -34577,5 +34577,38 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 6,
+    "patterns_used": 5696,
+    "timestamp": "2026-12-05T02:03:25.385608",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "I used to love this picture, I'm so disappointed to find out it was created by Claude :(",
+        "removed_items": [
+          "Claude still falls for old jailbreak exploits",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Hello # Mastodon developers, please prioritize fixing this regression so we can continue posting fro",
+        "removed_items": [
+          "Post-Quantum GitHub SSH"
+        ]
+      },
+      {
+        "group_size": 4,
+        "kept_item": "My OpenAI Dot made a discovery without me asking",
+        "removed_items": [
+          "OpenAI's matrix multiplication paper solved a harder problem in computer science\n\n<a href=\"https:&#x",
+          "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+          "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
