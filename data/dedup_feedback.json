@@ -34634,5 +34634,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 2,
+    "patterns_used": 5702,
+    "timestamp": "2026-12-05T18:11:40.963888",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Joint statement from Anthropic and OpenAI on recent advances in cryptography\n\n<a href=\"https:&#x2F;&",
+        "removed_items": [
+          "OpenAI mcpfs: MCP Filesystem Tools",
+          "My OpenAI Dot made a discovery without me asking"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
