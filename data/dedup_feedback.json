@@ -34610,5 +34610,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 64,
+    "duplicates_found": 3,
+    "patterns_used": 5700,
+    "timestamp": "2026-12-05T06:10:13.648916",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "As I have been struggling for vocabulary to describe it, henceforth I will be referring to \"the thin",
+        "removed_items": [
+          "My OpenAI Dot made a discovery without me asking",
+          "OpenAI's matrix multiplication paper solved a harder problem in computer science\n\n<a href=\"https:&#x"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude still falls for old jailbreak exploits",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
