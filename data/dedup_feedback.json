@@ -34674,5 +34674,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 2,
+    "patterns_used": 5707,
+    "timestamp": "2026-12-06T06:09:56.409438",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "I gave Claude a $100 drone and some instructions",
+        "removed_items": [
+          "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
