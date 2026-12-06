@@ -34651,5 +34651,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 2,
+    "patterns_used": 5705,
+    "timestamp": "2026-12-06T02:03:35.035536",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "San Francisco Chronicle: A California hiker used AI to navigate a mountain. It nearly killed him \"..",
+        "removed_items": [
+          "This is a good, thorough newspaper story, pegged to a ChatGPT anecdote and fleshed out with expert a"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "I gave Claude a $100 drone and some instructions",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
