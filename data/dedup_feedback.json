@@ -34691,5 +34691,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 2,
+    "patterns_used": 5711,
+    "timestamp": "2026-12-07T02:03:24.710881",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+        "removed_items": [
+          "French chateau owner takes Google to court over fake reviews"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
