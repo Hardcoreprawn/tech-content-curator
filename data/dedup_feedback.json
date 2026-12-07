@@ -34714,5 +34714,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 53,
+    "duplicates_found": 1,
+    "patterns_used": 5713,
+    "timestamp": "2026-12-07T06:15:15.905966",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
