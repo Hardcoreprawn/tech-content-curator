@@ -34760,5 +34760,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 63,
+    "duplicates_found": 2,
+    "patterns_used": 5721,
+    "timestamp": "2026-12-08T06:11:07.118510",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Ask HN: Is learning a waste of time?\n\nI spent the last 3 years or so and ~3.1k hours building a time",
+        "removed_items": [
+          "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code\n\nHi HN! I&#x27;m Thoma",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
