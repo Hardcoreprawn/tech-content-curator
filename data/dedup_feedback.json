@@ -34730,5 +34730,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 3,
+    "patterns_used": 5719,
+    "timestamp": "2026-12-08T02:03:28.742445",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Researchers found that several banks were sharing account applicants' personal information, includin",
+        "removed_items": [
+          "Ask HN: Is Learning a Waste of Time?\n\nI spent the last 3 years or so and ~3.1k hours building a time"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "removed_items": [
+          "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)\n\nHi HackerNews, I&#"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "GitHub needs collective moderation primitives",
+        "removed_items": [
+          "Disruption with GitHub Actions"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
