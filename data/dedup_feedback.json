@@ -34799,5 +34799,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 1,
+    "patterns_used": 5725,
+    "timestamp": "2026-12-09T06:12:56.409210",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
