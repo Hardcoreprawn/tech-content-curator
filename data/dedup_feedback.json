@@ -34815,5 +34815,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 2,
+    "patterns_used": 5727,
+    "timestamp": "2026-12-09T18:13:04.813243",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Anthropic tries to block Claude from being used to crack security systems",
+        "removed_items": [
+          "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
