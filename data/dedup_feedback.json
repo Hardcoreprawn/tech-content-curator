@@ -34851,5 +34851,23 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 3,
+    "patterns_used": 5731,
+    "timestamp": "2026-12-10T06:13:05.025867",
+    "examples": [
+      {
+        "group_size": 4,
+        "kept_item": "Ask HN: What are the best resources/examples for writing well?\n\nIn this age of AI and machine-writte",
+        "removed_items": [
+          "Anthropic announces Explore, a Claude artifacts app store",
+          "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
