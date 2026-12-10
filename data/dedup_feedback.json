@@ -34869,5 +34869,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 3,
+    "patterns_used": 5735,
+    "timestamp": "2026-12-10T18:13:51.902834",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "We just released Mastodon v5.0.1, v4.7.8, v4.6.14, v4.5.24 and v4.4.31. These versions include vario",
+        "removed_items": [
+          "GitHub Sponsors took a $1k fee on a $1k donation",
+          "GitHub Issues, Again\n\nGithub is having issues with actions again, no official reports from them but "
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
