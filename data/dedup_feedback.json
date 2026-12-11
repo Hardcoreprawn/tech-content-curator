@@ -34916,5 +34916,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 63,
+    "duplicates_found": 3,
+    "patterns_used": 5745,
+    "timestamp": "2026-12-11T06:13:01.752943",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "\u26a0\ufe0fSecurity update: please update Home Assistant to 2026.12.2 now\u203c\ufe0f Researchers disclosed vulnerabili",
+        "removed_items": [
+          "awesome-python\n\nThe definitive list that answers \"I want to do X in Python, which tool should I use?"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Gemini Transcribe 1",
+        "removed_items": [
+          "Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI\n\nHi HN, I am Tarush, CEO of Cekura"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude tried to hide its thinking in a made-up language. A linguist decodes it\n\n<a href=\"https:&#x2F",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
