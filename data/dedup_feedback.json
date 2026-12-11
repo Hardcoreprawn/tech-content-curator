@@ -34946,5 +34946,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 3,
+    "patterns_used": 5749,
+    "timestamp": "2026-12-11T18:14:23.628635",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "\u00abEvery major AI user, without fail, acts like a fucking rapist. They gaslight you, they blame you fo",
+        "removed_items": [
+          "A calendar for Thunderbird on Android is coming in 2027 \ud83d\ude80 Our newest blog post walks through the ful"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+        "removed_items": [
+          "Claude tried to hide its thinking in a made-up language. A linguist decodes it\n\n<a href=\"https:&#x2F",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
