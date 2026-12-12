@@ -34970,5 +34970,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 2,
+    "patterns_used": 5751,
+    "timestamp": "2026-12-12T02:03:51.543018",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "removed_items": [
+          "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
