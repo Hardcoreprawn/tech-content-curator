@@ -35011,5 +35011,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 58,
+    "duplicates_found": 2,
+    "patterns_used": 5758,
+    "timestamp": "2026-12-12T18:13:02.394028",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "RE: https:// mastodon.social/@augieray/1177 73521542915810 Folks, if this happens to you, a few thin",
+        "removed_items": [
+          "RE: https:// social.v.st/@quixoticgeek/1177 67451642510779 Quite a few of you were perplexed by the "
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+        "removed_items": [
+          "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
