@@ -1399292,5 +1399292,775 @@
       "story_type": "story"
     },
     "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.952928+00:00",
+    "content_preview": "A lot of smart people have said it already, but the reason we are seeing so much successful hacking right now globally is not super AI or anything super-spy. It's simply a way more efficient and faste",
+    "content_length": 1536,
+    "heuristic_score": 0.98,
+    "ai_score": 0.0,
+    "score_gap": -0.98,
+    "heuristic_reasoning": "Heuristic: very long, 3 tech keywords, viral engagement (1168), active discussion, announcement content, no code examples, no sources cited, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 390,
+      "reblogs_count": 356,
+      "replies_count": 22,
+      "created_at": "2026-12-13T01:33:07.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.972674+00:00",
+    "content_preview": "If you thought the MBA types who all had \u2018a great startup idea\u2019 but \u2018just needs a technical cofounder to build it\u2019 were awful They all use Claude now to churn out endless websites, decks, bad code tha",
+    "content_length": 373,
+    "heuristic_score": 0.95,
+    "ai_score": 0.0,
+    "score_gap": -0.95,
+    "heuristic_reasoning": "Heuristic: good length, very high engagement (719), active discussion, contains undervalued keyword: code, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 304,
+      "reblogs_count": 170,
+      "replies_count": 25,
+      "created_at": "2026-12-12T20:59:41.848Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.013877+00:00",
+    "content_preview": "RE: https:// mstdn.social/@DemocracyMatters ALot/117776027048637618 \u275d Nationalized health care would SAVE both money and lives! Those saying otherwise are trying to s\u0336c\u0336a\u0336r\u0336e\u0336 KILL you and protect the",
+    "content_length": 268,
+    "heuristic_score": 0.77,
+    "ai_score": 0.0,
+    "score_gap": -0.77,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), includes links, high engagement (108), link-only, shallow, single source, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 0,
+      "reblogs_count": 51,
+      "replies_count": 2,
+      "created_at": "2026-12-13T02:31:08.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.982536+00:00",
+    "content_preview": "Socialists spent centuries dreaming of how to collapse capitalism and capitalism went and found a way to collapse itself https:// tech.lgbt/@tay/117776665627425 896",
+    "content_length": 164,
+    "heuristic_score": 0.75,
+    "ai_score": 0.0,
+    "score_gap": -0.75,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), includes links, good engagement (77), somewhat educational, link-only, shallow, single source, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 27,
+      "reblogs_count": 22,
+      "replies_count": 2,
+      "created_at": "2026-12-13T04:33:01.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.986361+00:00",
+    "content_preview": "RE: https:// sfba.social/@MLNow/11777562271 0907017 An off-duty Border Protection officer shot and killed an unarmed San Francisco teacher in a fit of road rage. It\u2019s almost as if Homeland Security ag",
+    "content_length": 253,
+    "heuristic_score": 0.9500000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.9500000000000001,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), includes links, high engagement (164), announcement content, somewhat educational, link-only, shallow, single source, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 30,
+      "reblogs_count": 64,
+      "replies_count": 2,
+      "created_at": "2026-12-13T02:12:24.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.113372+00:00",
+    "content_preview": "Copyright mostly works to protect capital, not you. And now the House has passed a bill that moves oversight of the US Copyright Office away from the US Library of Congress, to the President. This fur",
+    "content_length": 904,
+    "heuristic_score": 1.02,
+    "ai_score": 0.0,
+    "score_gap": -1.02,
+    "heuristic_reasoning": "Heuristic: very long, 3 tech keywords, includes links, high engagement (200), no code examples, single source, contains undervalued keyword: from, contains undervalued keyword: your, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.45 adaptive)",
+    "metadata": {
+      "favourites_count": 44,
+      "reblogs_count": 75,
+      "replies_count": 2,
+      "created_at": "2026-12-13T01:13:54.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.017519+00:00",
+    "content_preview": ":aMystery: WARNING: Please be on the lookout for these scams. Commonly asking for credit card details via weird looking domains like \u201cservice-Information581.top\u201d The only way I ever ask for money is a",
+    "content_length": 273,
+    "heuristic_score": 0.8,
+    "ai_score": 0.0,
+    "score_gap": -0.8,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), good engagement (87), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 14,
+      "reblogs_count": 35,
+      "replies_count": 1,
+      "created_at": "2026-12-13T02:56:35.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.960613+00:00",
+    "content_preview": "I've struggled to keep up with the flood of # astrophysics papers on the # arxiv for some time. AI made it much worse. I have a finite amount of time to read papers. So I want to read papers written b",
+    "content_length": 516,
+    "heuristic_score": 0.92,
+    "ai_score": 0.0,
+    "score_gap": -0.92,
+    "heuristic_reasoning": "Heuristic: substantial length, 1 tech keyword(s), includes links, good engagement (72), single source, contains undervalued keyword: what, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "favourites_count": 1,
+      "reblogs_count": 34,
+      "replies_count": 1,
+      "created_at": "2026-12-13T02:24:37.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.019748+00:00",
+    "content_preview": "\u201cYou want the good news or the bad news?\u201d \u201cWell, good, I guess\u2026\u201d \u201cWe\u2019ve resolved the Hubble tension!\u201d \u201cWoohoo\u2014Nobel prize time for sure, gurl!\u201d \u201cMeh. Only if I publish.\u201d \u201cExcuse me, why would you not?",
+    "content_length": 727,
+    "heuristic_score": 0.63,
+    "ai_score": 0.0,
+    "score_gap": -0.63,
+    "heuristic_reasoning": "Heuristic: substantial length, 1 tech keyword(s), high engagement (333), emoji heavy, no sources cited, contains undervalued keyword: what, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 147,
+      "reblogs_count": 84,
+      "replies_count": 6,
+      "created_at": "2026-12-13T00:00:34.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.008900+00:00",
+    "content_preview": "\u201cOnly a good guy with a gun can stop a bad guy with a gun!\u201d A gunman attacks a Milwaukee Islamic center. An armed guard stops him. \u201cWAIT, NOT THAT GOOD GUY!\u201d Your hypocrisy has fucking whiplash. - The",
+    "content_length": 217,
+    "heuristic_score": 0.9500000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.9500000000000001,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), very high engagement (593), no code examples, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 193,
+      "reblogs_count": 185,
+      "replies_count": 10,
+      "created_at": "2026-12-12T21:48:54.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.011259+00:00",
+    "content_preview": "Always ask who's funding the argument. # TaxTheRich # socialsciences # poverty # USPolitics # Politics # Zer0Billionaires",
+    "content_length": 121,
+    "heuristic_score": 1.05,
+    "ai_score": 0.0,
+    "score_gap": -1.05,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), very high engagement (505), contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 145,
+      "reblogs_count": 165,
+      "replies_count": 10,
+      "created_at": "2026-12-12T22:00:25.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.002986+00:00",
+    "content_preview": "our system is air-gapped? Great. Have you considered gravity? \ud83d\ude0f Researchers transmitted binary data through a brick wall using a 1.8-tonne elevator counterweight and a gravimeter. Gravity cannot be pa",
+    "content_length": 476,
+    "heuristic_score": 0.9700000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.9700000000000001,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), includes links, very high engagement (683), active discussion, announcement content, no code examples, single source, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 227,
+      "reblogs_count": 186,
+      "replies_count": 28,
+      "created_at": "2026-12-12T21:18:36.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:16.949766+00:00",
+    "content_preview": "A trans linguist's heartfelt plea. I was born in North London. Lived there until I was about 9 and a half. At the time, I was perceived as a boy, and so the accent I developed was a simple North Londo",
+    "content_length": 1985,
+    "heuristic_score": 1.1800000000000002,
+    "ai_score": 0.0,
+    "score_gap": -1.1800000000000002,
+    "heuristic_reasoning": "Heuristic: very long, 2 tech keyword(s), very high engagement (751), educational content, no sources cited, contains undervalued keyword: what, contains undervalued keyword: from, contains undervalued keyword: code, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.55 adaptive)",
+    "metadata": {
+      "favourites_count": 124,
+      "reblogs_count": 303,
+      "replies_count": 7,
+      "created_at": "2026-12-12T20:09:42.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.054094+00:00",
+    "content_preview": "I found re-used images in Alzheimer's papers",
+    "content_length": 44,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 451,
+      "comments": 207,
+      "time": 1797111888,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.004955+00:00",
+    "content_preview": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "content_length": 68,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 297,
+      "comments": 155,
+      "time": 1797115726,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.021905+00:00",
+    "content_preview": "Memory safe C and C++, checked at compile time",
+    "content_length": 46,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 18,
+      "comments": 4,
+      "time": 1797139307,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.119666+00:00",
+    "content_preview": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "content_length": 74,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 27,
+      "comments": 2,
+      "time": 1797136495,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.134765+00:00",
+    "content_preview": "The abc conjecture [pdf]",
+    "content_length": 24,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 527,
+      "comments": 495,
+      "time": 1797099074,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.165897+00:00",
+    "content_preview": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+    "content_length": 76,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 61,
+      "comments": 8,
+      "time": 1797123809,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.185138+00:00",
+    "content_preview": "Installing PWA just became way easier",
+    "content_length": 37,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 130,
+      "comments": 41,
+      "time": 1797121300,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.482894+00:00",
+    "content_preview": "Where does P-256 live in a passport?",
+    "content_length": 36,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 34,
+      "comments": 7,
+      "time": 1797130303,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.174696+00:00",
+    "content_preview": "Cat Petting Simulator",
+    "content_length": 21,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 220,
+      "comments": 77,
+      "time": 1797106767,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.189834+00:00",
+    "content_preview": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "content_length": 72,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 317,
+      "comments": 62,
+      "time": 1797094970,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.216033+00:00",
+    "content_preview": "SSH-only operating system for the Macintosh SE",
+    "content_length": 46,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 23,
+      "comments": 3,
+      "time": 1797131506,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.241872+00:00",
+    "content_preview": "Unblockable Communication with Gravity [pdf]",
+    "content_length": 44,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 23,
+      "comments": 7,
+      "time": 1797131349,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.286447+00:00",
+    "content_preview": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "content_length": 35,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, contains undervalued keyword: code, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 110,
+      "comments": 5,
+      "time": 1797109984,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.300862+00:00",
+    "content_preview": "Play accordion on your laptop keyboard",
+    "content_length": 38,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 23,
+      "comments": 3,
+      "time": 1796843151,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.330386+00:00",
+    "content_preview": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "content_length": 79,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: short but viable, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 317,
+      "comments": 91,
+      "time": 1797097367,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.345674+00:00",
+    "content_preview": "Critical security update in Home Assistant 2026.12.2\n\n<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a>",
+    "content_length": 446,
+    "heuristic_score": 0.7000000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.7000000000000001,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), includes links, structured text, newsworthy announcement, no code examples, link-only, shallow, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 209,
+      "comments": 145,
+      "time": 1797095095,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.350625+00:00",
+    "content_preview": "The Squishy Physics Behind Sticky Notes",
+    "content_length": 39,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 5,
+      "comments": 0,
+      "time": 1796748300,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.367860+00:00",
+    "content_preview": "Teaching distributed SQLite to agree on what time it is",
+    "content_length": 55,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: short but viable, contains undervalued keyword: what, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 30,
+      "comments": 5,
+      "time": 1796837566,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.403540+00:00",
+    "content_preview": "Ask HN: What are your favorite niche books?\n\nIn any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few tha",
+    "content_length": 376,
+    "heuristic_score": 0.93,
+    "ai_score": 0.0,
+    "score_gap": -0.93,
+    "heuristic_reasoning": "Heuristic: good length, 1 tech keyword(s), structured text, personal content, somewhat educational, contains undervalued keyword: what, contains undervalued keyword: your, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.45 adaptive)",
+    "metadata": {
+      "score": 328,
+      "comments": 394,
+      "time": 1797085154,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.393118+00:00",
+    "content_preview": "Acorn Computers co-founder Chris Curry dies aged 80",
+    "content_length": 51,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: short but viable, contains undervalued keyword: computer, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 193,
+      "comments": 42,
+      "time": 1797039888,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.395537+00:00",
+    "content_preview": "SciFi Book Awards Browser",
+    "content_length": 25,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 6,
+      "comments": 1,
+      "time": 1797137328,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.406929+00:00",
+    "content_preview": "BMDS \u2013 Bare Metal Do Stuff",
+    "content_length": 26,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 70,
+      "comments": 15,
+      "time": 1797113865,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.418228+00:00",
+    "content_preview": "Building a 3\u2033 1S Toothpick FPV Drone",
+    "content_length": 36,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 73,
+      "comments": 19,
+      "time": 1796658290,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.446524+00:00",
+    "content_preview": "An Agreement with Andr\u00e9, and What's Next",
+    "content_length": 40,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, contains undervalued keyword: what, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 8,
+      "comments": 0,
+      "time": 1797135039,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.444906+00:00",
+    "content_preview": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+    "content_length": 80,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: years, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 138,
+      "comments": 95,
+      "time": 1797123938,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.438949+00:00",
+    "content_preview": "How Diplomats See the World",
+    "content_length": 27,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 714,
+      "comments": 180,
+      "time": 1797037744,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.452845+00:00",
+    "content_preview": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "content_length": 47,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 57,
+      "comments": 18,
+      "time": 1797114396,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.500616+00:00",
+    "content_preview": "The Libels of James VI and I",
+    "content_length": 28,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 7,
+      "comments": 0,
+      "time": 1796947280,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.535376+00:00",
+    "content_preview": "OriDomi \u2013 fold the DOM like paper",
+    "content_length": 33,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 8,
+      "comments": 0,
+      "time": 1797138325,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-13T06:11:17.532140+00:00",
+    "content_preview": "A Brain Tumor Patient's Journey",
+    "content_length": 31,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 86,
+      "comments": 14,
+      "time": 1796929636,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
   }
 ]
