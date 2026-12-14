@@ -35066,5 +35066,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 2,
+    "patterns_used": 5764,
+    "timestamp": "2026-12-14T18:13:24.871760",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web\n\nI\u2019m Archit, and I ",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "removed_items": [
+          "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg\n\nTabRetake: edit a fe"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
