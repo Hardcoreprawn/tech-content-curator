@@ -35151,5 +35151,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 2,
+    "patterns_used": 5776,
+    "timestamp": "2026-12-15T18:15:10.018153",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Hey friends, this year's COVID is quite brutal. As in 4-6 days of bed rest, 14+ days of lingering sy",
+        "removed_items": [
+          "Go Contributions in the LLM Era",
+          "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
