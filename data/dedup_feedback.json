@@ -35119,5 +35119,37 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 5,
+    "patterns_used": 5774,
+    "timestamp": "2026-12-15T06:12:45.197111",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "There are many horrors with ICE but this one stopped me in my tracks. Two ICE agents testified under",
+        "removed_items": [
+          "Service Degradation on Microsoft 365"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Hey y'all, Joaquin, an employee at a restaurant I go to got kidnapped by ICE, and they've been detai",
+        "removed_items": [
+          "Kill Your Darlings: Your Network Edge Needs to Go",
+          "Go talks catalog: Explore Go conference talks"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
+        "removed_items": [
+          "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web\n\nI\u2019m Archit, and I ",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
