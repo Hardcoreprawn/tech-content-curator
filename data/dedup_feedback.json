@@ -35089,5 +35089,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 5,
+    "patterns_used": 5770,
+    "timestamp": "2026-12-15T02:03:52.474609",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Just the Links: EFF has built a browser extension that blocks AI overviews on Google and Bing search",
+        "removed_items": [
+          "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "There are many horrors with ICE but this one stopped me in my tracks. Two ICE agents testified under",
+        "removed_items": [
+          "Service Degradation on Microsoft 365"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Hey y'all, Joaquin, an employee at a restaurant I go to got kidnapped by ICE, and they've been detai",
+        "removed_items": [
+          "Kill Your Darlings: Your Network Edge Needs to Go"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
