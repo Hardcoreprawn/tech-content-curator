@@ -35216,5 +35216,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 4,
+    "patterns_used": 5789,
+    "timestamp": "2026-12-16T18:10:45.704818",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "# Google said Wednesday that it had agreed to allow # students to use its search tools without their",
+        "removed_items": [
+          "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Gemini Titanium",
+        "removed_items": [
+          "Gemini Decision 2\n\n<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Micron and Apple expand partnership with American-made memory",
+        "removed_items": [
+          "Researcher releases iOS zero-day after no response from Apple"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
