@@ -35246,5 +35246,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 63,
+    "duplicates_found": 5,
+    "patterns_used": 5797,
+    "timestamp": "2026-12-17T02:03:18.561980",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "#3338 - Internet Friends https:// xkcd.com/3338/ https://www. explainxkcd.com/wiki/index.php /3338:_",
+        "removed_items": [
+          "Upcoming Critical PHP Security Release"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "They have seized Anna\u2019s Archive assets presumably on copyright grounds. I\u2019m sure Anthropic\u2019s and Ope",
+        "removed_items": [
+          "Opensky \u2013 Open-source alternative to OpenAI Skydive"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Gemini Live 1 and Gemini Live Duplex 1",
+        "removed_items": [
+          "Gemini Titanium"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
