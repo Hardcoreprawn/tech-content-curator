@@ -35306,5 +35306,37 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 7,
+    "patterns_used": 5807,
+    "timestamp": "2026-12-17T18:09:28.919974",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "\"People on the Fedi are posting lots of nudes and smut. It's a problem.\" No. It's a _feature._ Real ",
+        "removed_items": [
+          "Once the Apple Watch \"always listening\" feature has shipped, go to someone wearing one and say: \"I r",
+          "Go 1.28 Release Candidate is released"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "We just released Mastodon v5.0.3, v4.7.10, v4.6.16, v4.5.26 and v4.4.33, hopefully our last releases",
+        "removed_items": [
+          "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)\n\nhttps:&#x2F;&#x2F;githu"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Everyone was just saying how much they miss the '90s. Well Microsoft is bringing them back https://w",
+        "removed_items": [
+          "Microsoft is down again affecting services including office, cloud, onedrive, teams and more. This i",
+          "Good grief!!! Microsoft says users may need to reinstall Windows to resolve a known issue that cause"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
