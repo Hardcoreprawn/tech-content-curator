@@ -35276,5 +35276,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 43,
+    "duplicates_found": 3,
+    "patterns_used": 5803,
+    "timestamp": "2026-12-17T06:10:16.173609",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Can we finally have Randall Munroe entered in the Internet Hall of Fame, please? I mean, seriously, ",
+        "removed_items": [
+          "Show HN: I'm 80 and built a wisdom playground with AI\n\nHi HN. I&#x27;m 80. Over a long life I&#x27;v"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Gemini Live 1 and Gemini Live Duplex 1",
+        "removed_items": [
+          "Gemini Titanium"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+        "removed_items": [
+          "I don't want your goddamn Claude output\n\nJesus H Christ the number of people bombarding me with wall"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
