@@ -35362,5 +35362,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 3,
+    "patterns_used": 5814,
+    "timestamp": "2026-12-18T06:09:22.070934",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "1Password got compromised through an employee doing a fake interview https:// news.thesurface.ai/1pa",
+        "removed_items": [
+          "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR\n\nHello, we&#x27;re the co-founders of"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude Conjectures",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Google Search now forcing login after 30 results",
+        "removed_items": [
+          "Ask HN: Google disabled my company's billing mail out of the blue\n\nHey,<p>Long time lurker here.<p>I"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
