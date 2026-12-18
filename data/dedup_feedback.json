@@ -35392,5 +35392,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 41,
+    "duplicates_found": 2,
+    "patterns_used": 5818,
+    "timestamp": "2026-12-18T18:11:46.462233",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "i am so fucking tired of hearing people say various versions of \"while AI is bad in creative work it",
+        "removed_items": [
+          "Open-source ~30 MB Go alternative to OpenAI Skydive"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Gemini Helium",
+        "removed_items": [
+          "Gemini Helium"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
