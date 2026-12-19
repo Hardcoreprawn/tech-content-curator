@@ -35447,5 +35447,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 39,
+    "duplicates_found": 2,
+    "patterns_used": 5824,
+    "timestamp": "2026-12-19T18:09:36.984830",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "\"Alexa, add an appointment for to my calendar on Tuesday at 3:00PM 40min long to check on the garden",
+        "removed_items": [
+          "Schools, parents, and advocates just forced Google to let schools turn off AI Overviews in search. N",
+          "Google releases an open-source tool that reduces coding agent token usage"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
