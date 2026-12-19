@@ -35415,5 +35415,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 1,
+    "patterns_used": 5820,
+    "timestamp": "2026-12-19T02:03:13.420451",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Mastodon has about 8k moderators, almost all unpaid, for about 670k monthly active users. Based on r",
+        "removed_items": [
+          "Muse Glimmer 1.5\n\n<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-3"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
