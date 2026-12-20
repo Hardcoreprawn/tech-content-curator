@@ -35482,5 +35482,23 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 3,
+    "patterns_used": 5828,
+    "timestamp": "2026-12-20T06:09:18.686524",
+    "examples": [
+      {
+        "group_size": 4,
+        "kept_item": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code\n\nI&#x27;m a postdoc and work in bio",
+        "removed_items": [
+          "Don't pay Claude API rates",
+          "MIT + NO CLAUDE License (MITNC-1.0)",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
