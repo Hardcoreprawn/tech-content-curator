@@ -35500,5 +35500,35 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 3,
+    "patterns_used": 5831,
+    "timestamp": "2026-12-20T18:10:58.125700",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Absolutely glorious: this Github repo contains the phone workflows and buried URLs to cancel subscri",
+        "removed_items": [
+          "The reconstructed Simula 1986 standard is now available\n\nThis year I gained access to the minutes of"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "# OTD , 30 years ago: # Apple announced it would buy NeXT for $400 million, in what CNET called a \"s",
+        "removed_items": [
+          "Show HN: A web browser for going down rabbit holes\n\nHey HN! I&#x27;m John, the solo dev behind Canva"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code\n\nI&#x27;m a postdoc and work in bio",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
