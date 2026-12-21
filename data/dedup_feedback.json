@@ -35530,5 +35530,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 3,
+    "patterns_used": 5835,
+    "timestamp": "2026-12-21T02:03:22.310646",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)\n\nWindows NT 4.0&#x27;s",
+        "removed_items": [
+          "awesome-python\n\nThe definitive list that answers \"I want to do X in Python, which tool should I use?"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Show HN: Which way should your coffee lid hole point?\n\nThis is one of those fundamentaly important q",
+        "removed_items": [
+          "Anthropic to block Claude from being used to pretrain new AI models",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
