@@ -35658,5 +35658,38 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 6,
+    "patterns_used": 5858,
+    "timestamp": "2026-12-22T18:11:19.281134",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "This is one of the grossest things I've read in a long time. They deserve the scorn they get for it.",
+        "removed_items": [
+          "Astra Refuses to Write Code\n\nThis is my fourth month developing MARK, my SAT solver, with ChatGPT, D"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "capitalism didn't build the Starship Enterprise. it is understood that Earth had to embrace a # soci",
+        "removed_items": [
+          "Ask HN: Any way we could have an additional, non-AI frontpage?\n\nJust to filter AI-related discussion"
+        ]
+      },
+      {
+        "group_size": 5,
+        "kept_item": "Claude Opus 5.6 requires data retention by default",
+        "removed_items": [
+          "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+          "Ask HN: Where did you move to from Claude Code\n\nFor the past year I\u2019ve been paying Anthropic for a m",
+          "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
