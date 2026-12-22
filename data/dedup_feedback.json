@@ -35594,5 +35594,37 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 5,
+    "patterns_used": 5846,
+    "timestamp": "2026-12-22T02:03:16.909000",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "An OpenAI employee, speaking anonymously, reported that the AIs were in the closet making babies and",
+        "removed_items": [
+          "OpenAI Voyager"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "New, from me: Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge The Department",
+        "removed_items": [
+          "Google Antigravity on Android and iOS",
+          "GNM \u2013 Google's new open-source 3D digital human head engine"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Opus 5.6 and Sonnet 5.6\n\nSystem card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a20",
+        "removed_items": [
+          "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
