@@ -35707,5 +35707,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 37,
+    "duplicates_found": 1,
+    "patterns_used": 5860,
+    "timestamp": "2026-12-23T06:10:09.447295",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "A note on the use of \u201ctechnical debt\u201d to describe software issues that are left unaddressed: some pe",
+        "removed_items": [
+          "Next.js now supports Go route handlers"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
