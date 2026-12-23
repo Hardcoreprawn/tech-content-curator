@@ -35723,5 +35723,31 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 58,
+    "duplicates_found": 5,
+    "patterns_used": 5864,
+    "timestamp": "2026-12-23T18:11:21.273898",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Beating optimized CUDA with ordinary Rust",
+        "removed_items": [
+          "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "Rust Tokio Mutex vs. Std Mutex"
+        ]
+      },
+      {
+        "group_size": 4,
+        "kept_item": "Tell HN: Claude Is Stopping My Everything\n\nClaude has gotten out of control. I too am quitting it. A",
+        "removed_items": [
+          "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "Anthropic doesn't need you forever\n\nOver the past week there&#x27;s been a significant amount of out",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
