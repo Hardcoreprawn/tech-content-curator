@@ -35774,5 +35774,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 2,
+    "patterns_used": 5869,
+    "timestamp": "2026-12-24T18:11:17.010273",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Some good tech news too, as The Netherlands is the first country to ban the sale of Meta\u2019s AI glasse",
+        "removed_items": [
+          "\ud83d\udd25 Breaking from the Netherlands : Meta glasses are banned from being sold in the Netherlands, an Ams",
+          "Dutch court orders Meta to halt sales of smart glasses in the Netherlands\n\n<a href=\"https:&#x2F;&#x2"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
