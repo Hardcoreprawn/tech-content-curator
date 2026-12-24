@@ -35749,5 +35749,30 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 4,
+    "patterns_used": 5868,
+    "timestamp": "2026-12-24T02:03:28.061920",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "The only \"crime\" of Somali Americans is that they exist. Their mere existence enrages these feckless",
+        "removed_items": [
+          "Tell HN: OpenAI is nerfing their models too, even with Daybreak\n\nToday I have been doing a fun, Chri",
+          "Where the joules go in verified code: Rattle's zlib, measured"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Beating optimized CUDA with ordinary Rust",
+        "removed_items": [
+          "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive\n\nDardo is an open-source M"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
