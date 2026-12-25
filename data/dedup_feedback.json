@@ -35822,5 +35822,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 57,
+    "duplicates_found": 2,
+    "patterns_used": 5877,
+    "timestamp": "2026-12-25T06:10:09.949904",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands\n\n<a href=\"https:&#x2F;&#x2",
+        "removed_items": [
+          "Meta's legal exposure for spammy ads isn't going away quickly"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia\n\nHey HN! I&#x27;ve been working for the past 2 months on",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
