@@ -35791,5 +35791,36 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 58,
+    "duplicates_found": 4,
+    "patterns_used": 5873,
+    "timestamp": "2026-12-25T02:03:07.836504",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands\n\n<a href=\"https:&#x2F;&#x2",
+        "removed_items": [
+          "Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia\n\nHey HN! I&#x27;ve been working for the past 2 months on",
+        "removed_items": [
+          "Ombrine \u2013 a web browser written from scratch in Go",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "NitroUI builds native iOS and Android apps with React and TypeScript",
+        "removed_items": [
+          "react\n\nThe library for web and native user interfaces."
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
