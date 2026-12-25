@@ -35845,5 +35845,30 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 55,
+    "duplicates_found": 4,
+    "patterns_used": 5881,
+    "timestamp": "2026-12-25T18:11:14.423965",
+    "examples": [
+      {
+        "group_size": 4,
+        "kept_item": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?\n\nJust read through Anth",
+        "removed_items": [
+          "Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview\n\nI wanted a text edi",
+          "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload\n\nSmall PoC of SwiftUI-like fra",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+        "removed_items": [
+          "What's New in Ruby 4.1"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
