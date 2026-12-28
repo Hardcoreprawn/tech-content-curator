@@ -35944,5 +35944,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 2,
+    "patterns_used": 5889,
+    "timestamp": "2026-12-28T18:11:26.657275",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "So... Accor is telling me that I cannot use MFA with my customer account until my account \"qualifies",
+        "removed_items": [
+          "Ask HN: My employer got me misdiagnosed with schizophrenia\n\nthis was in 2021. They cited my emails a"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
