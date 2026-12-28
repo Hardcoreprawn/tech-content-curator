@@ -35904,5 +35904,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 1,
+    "patterns_used": 5883,
+    "timestamp": "2026-12-28T02:03:23.369285",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
