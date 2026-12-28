@@ -35920,5 +35920,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 3,
+    "patterns_used": 5885,
+    "timestamp": "2026-12-28T06:13:50.300605",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "My SO showed me one of her old power banks that she just had found in a backpack in the closet. \"Sho",
+        "removed_items": [
+          "If you\u2019re struggling with giving yourself permission to take a nap, bath, or other restful thing: *h"
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "removed_items": [
+          "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
