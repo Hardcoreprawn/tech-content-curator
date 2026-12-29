@@ -36001,5 +36001,25 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 60,
+    "duplicates_found": 5,
+    "patterns_used": 5895,
+    "timestamp": "2026-12-29T18:11:57.413492",
+    "examples": [
+      {
+        "group_size": 6,
+        "kept_item": "A hidden scanner found in Claude\u2019s desktop app raises questions about AI privacy \"...The San Francis",
+        "removed_items": [
+          "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "Removing a fraud prevention test from Claude",
+          "Anthropic removes Claude feature that silently scanned your devices",
+          "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
