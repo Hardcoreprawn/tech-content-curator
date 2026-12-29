@@ -35984,5 +35984,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 57,
+    "duplicates_found": 2,
+    "patterns_used": 5893,
+    "timestamp": "2026-12-29T06:10:19.205892",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Removing a fraud prevention test from Claude",
+        "removed_items": [
+          "Check if Claude Desktop's hidden device check ran on your computer",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
