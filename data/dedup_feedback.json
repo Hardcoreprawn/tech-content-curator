@@ -35967,5 +35967,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 42,
+    "duplicates_found": 2,
+    "patterns_used": 5891,
+    "timestamp": "2026-12-29T02:06:00.427841",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Check if Claude Desktop's hidden device check ran on your computer",
+        "removed_items": [
+          "Removing a fraud prevention test from Claude",
+          "Anthropic engineer confirms putting a trojan in Claude Desktop"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
