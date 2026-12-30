@@ -36037,5 +36037,22 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 58,
+    "duplicates_found": 2,
+    "patterns_used": 5897,
+    "timestamp": "2026-12-30T06:09:50.897923",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Hey, are you using # Claude in any research pipeline? You should not. It is deliberately sabotaging ",
+        "removed_items": [
+          "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
