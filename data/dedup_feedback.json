@@ -36054,5 +36054,28 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 58,
+    "duplicates_found": 2,
+    "patterns_used": 5901,
+    "timestamp": "2026-12-30T18:11:18.957466",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+        "removed_items": [
+          "Japan engineer behind QR code drew inspiration from Go board games with father"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
