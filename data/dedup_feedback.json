@@ -36021,5 +36021,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 1,
+    "patterns_used": 5897,
+    "timestamp": "2026-12-30T02:03:30.974921",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Happy 17th Birthday, KrebsOnSecurity.com! I recap some of this year's most-cited reporting. Oddly en",
+        "removed_items": [
+          "Japan engineer behind QR code drew inspiration from Go board games with father"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
