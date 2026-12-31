@@ -36077,5 +36077,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 61,
+    "duplicates_found": 3,
+    "patterns_used": 5905,
+    "timestamp": "2026-12-31T06:10:21.711023",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Dude. Bro. Look around your abode. Do you see a carbon monoxide detector (looks like a smoke alarm, ",
+        "removed_items": [
+          "Wow. So, a while back a publisher contacted me about republishing something of mine in an anthology."
+        ]
+      },
+      {
+        "group_size": 3,
+        "kept_item": "Request Your Claude Data",
+        "removed_items": [
+          "Anthropic Claude Desktop Privacy Class Action Complaint",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
