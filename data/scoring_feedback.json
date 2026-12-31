@@ -1463237,5 +1463237,627 @@
       "open_issues": 1852
     },
     "source": "github"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:07.935031+00:00",
+    "content_preview": "Claude Sift Beacon Evidence",
+    "content_length": 27,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 1183,
+      "comments": 407,
+      "time": 1798707046,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:07.985391+00:00",
+    "content_preview": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "content_length": 80,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 209,
+      "comments": 59,
+      "time": 1798703352,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.111207+00:00",
+    "content_preview": "The dog didn't usually go under the girl's bed. There were monsters there. But there are things worse than monsters. \"Can I hide here?\" he whimpered. \"What's going on out there?\" the monsters replied.",
+    "content_length": 334,
+    "heuristic_score": 0.9,
+    "ai_score": 0.0,
+    "score_gap": -0.9,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), high engagement (400), no code examples, contains undervalued keyword: what, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 143,
+      "reblogs_count": 118,
+      "replies_count": 7,
+      "created_at": "2026-12-31T17:07:14.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.104900+00:00",
+    "content_preview": "Kessler syndrome here we come! They authorized the first SpaceX-million-satellite-orbital-data-center copycat filing from Starcloud, a totally unknown company, for 88,000 sats. I guess that means they",
+    "content_length": 587,
+    "heuristic_score": 1.3,
+    "ai_score": 0.0,
+    "score_gap": -1.3,
+    "heuristic_reasoning": "Heuristic: substantial length, 3 tech keywords, includes links, high engagement (203), no code examples, contains undervalued keyword: show, contains undervalued keyword: from, contains undervalued keyword: your, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.55 adaptive)",
+    "metadata": {
+      "favourites_count": 33,
+      "reblogs_count": 79,
+      "replies_count": 4,
+      "created_at": "2026-12-31T17:09:46.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.025823+00:00",
+    "content_preview": "As this year comes to a close, hold on to each other as we warp into the next, and may 2027 carry us to kinder, more hopeful worlds. Happy New Year\u2019s Eve, my friends. \ud83d\udd96",
+    "content_length": 168,
+    "heuristic_score": 0.7000000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.7000000000000001,
+    "heuristic_reasoning": "Heuristic: good length, high engagement (177), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 2,
+      "reblogs_count": 74,
+      "replies_count": 9,
+      "created_at": "2026-12-31T15:32:50.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.065319+00:00",
+    "content_preview": "people try to be moderate in their AI position by conceding things it's useful for, but I've noticed that that concession is usually just whatever thing that person is not personally good at. You get ",
+    "content_length": 487,
+    "heuristic_score": 0.7000000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.7000000000000001,
+    "heuristic_reasoning": "Heuristic: substantial length, 3 tech keywords, high engagement (143), personal content, no code examples, contains undervalued keyword: what, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "favourites_count": 45,
+      "reblogs_count": 40,
+      "replies_count": 6,
+      "created_at": "2026-12-31T17:13:02.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.062022+00:00",
+    "content_preview": "annum novum faustum felicem omnibus amicis! (Happy New Year to all our friends!) # annumnovumfelicemfaustum # happynewyear",
+    "content_length": 122,
+    "heuristic_score": 0.7000000000000001,
+    "ai_score": 0.0,
+    "score_gap": -0.7000000000000001,
+    "heuristic_reasoning": "Heuristic: good length, high engagement (118), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 0,
+      "reblogs_count": 53,
+      "replies_count": 4,
+      "created_at": "2026-12-31T16:14:24.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.409307+00:00",
+    "content_preview": "I am rapidly loosing respect for all my peers due to their use of Gen AI / LLMs. I get it if you are forced to at work for your job, though if you are senior enough you should push back. This ends up ",
+    "content_length": 298,
+    "heuristic_score": 1.0,
+    "ai_score": 0.0,
+    "score_gap": -1.0,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), high engagement (341), no code examples, contains undervalued keyword: your, contains undervalued keyword: over, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "favourites_count": 167,
+      "reblogs_count": 75,
+      "replies_count": 8,
+      "created_at": "2026-12-31T15:00:10.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.100578+00:00",
+    "content_preview": "Do y'all want to participate in a collective art project? I'm curious about how # 40C3 is mapped in your heads! Take a sheet of paper (or a digital canvas) and, without looking at a reference, draw yo",
+    "content_length": 483,
+    "heuristic_score": 1.1,
+    "ai_score": 0.0,
+    "score_gap": -1.1,
+    "heuristic_reasoning": "Heuristic: substantial length, 1 tech keyword(s), high engagement (366), active discussion, contains undervalued keyword: what, contains undervalued keyword: your, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "favourites_count": 97,
+      "reblogs_count": 88,
+      "replies_count": 31,
+      "created_at": "2026-12-31T14:13:29.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:07.988424+00:00",
+    "content_preview": "I cannot believe it, but I got an MRI appointment today! Never underestimate the power of middle aged women who work at the appointment desk. Because initially they were saying it would have to be nex",
+    "content_length": 697,
+    "heuristic_score": 0.68,
+    "ai_score": 0.0,
+    "score_gap": -0.68,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), high engagement (272), announcement content, no code examples, no sources cited, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "favourites_count": 138,
+      "reblogs_count": 49,
+      "replies_count": 12,
+      "created_at": "2026-12-31T15:36:23.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.353665+00:00",
+    "content_preview": "Brilliant! \ud83c\uddfa\ud83c\udde6 Per tradition the Danish king is not political, but tonight His Majesty King Frederik X got around that by saying: \u201cIn Ukraine, the fight for freedom continues. The Ukrainians fight on, ",
+    "content_length": 497,
+    "heuristic_score": 0.8,
+    "ai_score": 0.0,
+    "score_gap": -0.8,
+    "heuristic_reasoning": "Heuristic: substantial length, 2 tech keyword(s), good engagement (79), no code examples, contains undervalued keyword: show, contains undervalued keyword: years, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "favourites_count": 23,
+      "reblogs_count": 25,
+      "replies_count": 2,
+      "created_at": "2026-12-31T17:44:06.000Z",
+      "language": "en",
+      "instance": "https://hachyderm.io",
+      "source_type": "trending",
+      "source_name": "mastodon_trending"
+    },
+    "source": "mastodon"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.280574+00:00",
+    "content_preview": "ChatGPT Desktop uploads local code with training and analytics off",
+    "content_length": 66,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: code, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 786,
+      "comments": 301,
+      "time": 1798729285,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.118436+00:00",
+    "content_preview": "Most frontier labs are tracking you, and you cannot stop them",
+    "content_length": 61,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 135,
+      "comments": 63,
+      "time": 1798737725,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.115637+00:00",
+    "content_preview": "Niri 26.12 Released",
+    "content_length": 19,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, announcement content, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 108,
+      "comments": 50,
+      "time": 1798729122,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.122125+00:00",
+    "content_preview": "\"Good Enough\" Local Inference on Mac",
+    "content_length": 36,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 142,
+      "comments": 89,
+      "time": 1798725876,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:07.982402+00:00",
+    "content_preview": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "content_length": 80,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 66,
+      "comments": 38,
+      "time": 1798551198,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.090116+00:00",
+    "content_preview": "Performance Prompts",
+    "content_length": 19,
+    "heuristic_score": 0.43000000000000005,
+    "ai_score": 0.0,
+    "score_gap": -0.43000000000000005,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), some depth, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 189,
+      "comments": 32,
+      "time": 1798719339,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.143253+00:00",
+    "content_preview": "Tell HN: Happy New Year\n\nfrom sympy import nextprime<p>print(nextprime(2017))",
+    "content_length": 77,
+    "heuristic_score": 0.45,
+    "ai_score": 0.0,
+    "score_gap": -0.45,
+    "heuristic_reasoning": "Heuristic: short but viable, structured text, contains undervalued keyword: from, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 502,
+      "comments": 180,
+      "time": 1798711884,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.181688+00:00",
+    "content_preview": "US enacts first law banning prediction market contracts tied to war, terrorism",
+    "content_length": 78,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 183,
+      "comments": 128,
+      "time": 1798728493,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.461547+00:00",
+    "content_preview": "9,502 programming languages in one self-reproducing loop",
+    "content_length": 56,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 108,
+      "comments": 72,
+      "time": 1798725313,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.265493+00:00",
+    "content_preview": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works\n\nHey there!<p>For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and ",
+    "content_length": 2848,
+    "heuristic_score": 1.5299999999999998,
+    "ai_score": 0.0,
+    "score_gap": -1.5299999999999998,
+    "heuristic_reasoning": "Heuristic: very long, 4 tech keywords, includes links, structured text, announcement content, somewhat educational, technical depth, no code examples, thread post (may lack context), contains undervalued keyword: what, contains undervalued keyword: show, contains undervalued keyword: from, contains undervalued keyword: computer, contains undervalued keyword: code, contains undervalued keyword: years, engagement above learned threshold: 0 (+0.75 adaptive)",
+    "metadata": {
+      "score": 13,
+      "comments": 0,
+      "time": 1798639521,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.504212+00:00",
+    "content_preview": "Goodbye EC-256",
+    "content_length": 14,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 63,
+      "comments": 27,
+      "time": 1798721979,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.285051+00:00",
+    "content_preview": "Nice Plaintext Formats",
+    "content_length": 22,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: too short, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 62,
+      "comments": 20,
+      "time": 1798557515,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.474207+00:00",
+    "content_preview": "Cryptographic Algorithm Transitions\n\n<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30&#x",
+    "content_length": 312,
+    "heuristic_score": 0.6799999999999999,
+    "ai_score": 0.0,
+    "score_gap": -0.6799999999999999,
+    "heuristic_reasoning": "Heuristic: good length, 2 tech keyword(s), includes links, structured text, some depth, no code examples, link-only, shallow, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 680,
+      "comments": 426,
+      "time": 1798670852,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.276251+00:00",
+    "content_preview": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "content_length": 69,
+    "heuristic_score": 0.35,
+    "ai_score": 0.0,
+    "score_gap": -0.35,
+    "heuristic_reasoning": "Heuristic: short but viable, contains undervalued keyword: show, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 159,
+      "comments": 34,
+      "time": 1798703734,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.294743+00:00",
+    "content_preview": "ARTEX attacks and how to stop them",
+    "content_length": 34,
+    "heuristic_score": 0.22999999999999998,
+    "ai_score": 0.0,
+    "score_gap": -0.22999999999999998,
+    "heuristic_reasoning": "Heuristic: too short, somewhat educational, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 136,
+      "comments": 73,
+      "time": 1798710124,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.338493+00:00",
+    "content_preview": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+    "content_length": 60,
+    "heuristic_score": 0.55,
+    "ai_score": 0.0,
+    "score_gap": -0.55,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), contains undervalued keyword: show, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 29,
+      "comments": 11,
+      "time": 1798553480,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.531091+00:00",
+    "content_preview": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "content_length": 53,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: short but viable, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 9,
+      "comments": 0,
+      "time": 1798740280,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.452901+00:00",
+    "content_preview": "Home Assistant, beyond the light switch",
+    "content_length": 39,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 82,
+      "comments": 40,
+      "time": 1798728674,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.448089+00:00",
+    "content_preview": "Maybe We're All a Bit Liable?",
+    "content_length": 29,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 83,
+      "comments": 52,
+      "time": 1798722462,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.501152+00:00",
+    "content_preview": "JD.com to train 100k engineers to run robots remotely",
+    "content_length": 53,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 76,
+      "comments": 78,
+      "time": 1798642296,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.445724+00:00",
+    "content_preview": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "content_length": 68,
+    "heuristic_score": 0.45000000000000007,
+    "ai_score": 0.0,
+    "score_gap": -0.45000000000000007,
+    "heuristic_reasoning": "Heuristic: short but viable, 1 tech keyword(s), engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 142,
+      "comments": 147,
+      "time": 1798729764,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.535518+00:00",
+    "content_preview": "Kimi 3.2 Flash (332B)",
+    "content_length": 21,
+    "heuristic_score": 0.15,
+    "ai_score": 0.0,
+    "score_gap": -0.15,
+    "heuristic_reasoning": "Heuristic: too short, engagement above learned threshold: 0 (+0.15 adaptive)",
+    "metadata": {
+      "score": 110,
+      "comments": 52,
+      "time": 1798722831,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.516590+00:00",
+    "content_preview": "Computer, Please",
+    "content_length": 16,
+    "heuristic_score": 0.25,
+    "ai_score": 0.0,
+    "score_gap": -0.25,
+    "heuristic_reasoning": "Heuristic: too short, contains undervalued keyword: computer, engagement above learned threshold: 0 (+0.25 adaptive)",
+    "metadata": {
+      "score": 311,
+      "comments": 104,
+      "time": 1798679972,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
+  },
+  {
+    "timestamp": "2026-12-31T18:11:08.523885+00:00",
+    "content_preview": "4chan has now banned real pornography site-wide\n\nGlobal Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in ",
+    "content_length": 604,
+    "heuristic_score": 1.0499999999999998,
+    "ai_score": 0.0,
+    "score_gap": -1.0499999999999998,
+    "heuristic_reasoning": "Heuristic: substantial length, 1 tech keyword(s), structured text, newsworthy announcement, contains undervalued keyword: from, contains undervalued keyword: computer, engagement above learned threshold: 0 (+0.35 adaptive)",
+    "metadata": {
+      "score": 350,
+      "comments": 491,
+      "time": 1798720299,
+      "source_name": "hackernews",
+      "story_type": "story"
+    },
+    "source": "hackernews"
   }
 ]

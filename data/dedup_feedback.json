@@ -36101,5 +36101,29 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 39,
+    "duplicates_found": 3,
+    "patterns_used": 5909,
+    "timestamp": "2026-12-31T18:11:05.640433",
+    "examples": [
+      {
+        "group_size": 3,
+        "kept_item": "Claude Sift Beacon Evidence",
+        "removed_items": [
+          "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+          "Unrequested \"safety\" changes by Claude"
+        ]
+      },
+      {
+        "group_size": 2,
+        "kept_item": "Google Glasses",
+        "removed_items": [
+          "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
