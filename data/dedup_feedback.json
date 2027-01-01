@@ -36125,5 +36125,24 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 55,
+    "duplicates_found": 4,
+    "patterns_used": 5909,
+    "timestamp": "2027-01-01T02:03:26.318113",
+    "examples": [
+      {
+        "group_size": 5,
+        "kept_item": "Claude Sift Beacon Evidence\n\n<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;21",
+        "removed_items": [
+          "Tattle HN: Opus 5.5 is aggressivly checking licenses\n\nSuddenly Opus 5.5 is aggressively checking lic",
+          "Ask HN: Good Alternatives to Claude?\n\nOK, after recent events, I guess I&#x27;m going to deClaude. U",
+          "Ask HN: What explains Anthropic's recent string of unpopular decisions?\n\nOver the past month, many A",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
