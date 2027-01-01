@@ -36144,5 +36144,24 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 62,
+    "duplicates_found": 4,
+    "patterns_used": 5911,
+    "timestamp": "2027-01-01T06:10:37.218001",
+    "examples": [
+      {
+        "group_size": 5,
+        "kept_item": "Claude Sift Beacon Evidence\n\n<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;21",
+        "removed_items": [
+          "Tell HN: Opus 5.5 is aggressively checking licenses\n\nSuddenly Opus 5.5 is aggressively checking lice",
+          "Ask HN: Good alternatives to Claude?\n\nOK, after recent events, I guess I&#x27;m going to deClaude. U",
+          "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
