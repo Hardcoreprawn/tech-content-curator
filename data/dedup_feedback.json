@@ -36187,5 +36187,21 @@
       }
     ],
     "user_corrections": null
+  },
+  {
+    "items_processed": 59,
+    "duplicates_found": 1,
+    "patterns_used": 5917,
+    "timestamp": "2027-01-02T02:03:18.185266",
+    "examples": [
+      {
+        "group_size": 2,
+        "kept_item": "Newer Claude seems more willing to implement user tracking",
+        "removed_items": [
+          "ECC\n\nThe agent harness performance optimization system. Skills, instincts, memory, security, and res"
+        ]
+      }
+    ],
+    "user_corrections": null
   }
 ]
